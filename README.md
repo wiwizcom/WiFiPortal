@@ -179,3 +179,5 @@ EMail: support@wiwiz.com
 2026-02-14: 修复IP地址变更时流量上报错误的问题；优化日志
 
 2026-11-07: 裁剪LOG文件；优化漫游逻辑；新增Luci保活
+
+2026-11-29: 优化编译选项，适配OpenWrt Snapshot
